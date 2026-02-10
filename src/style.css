@@ -1,0 +1,48 @@
+body {
+     background-color: rgb(245,245,245);
+}
+
+.scorecard-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.scorecard-card h6 {
+  font-size: 25px;       
+  font-weight: 600;
+}
+
+
+.scorecard-row {
+  background-color: rgb(232,240,255);
+  padding: 22px 32px;       
+  margin: 15px;       
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 72px;          
+  border-radius: 8px;
+}
+
+.test-header {
+  background: #f5f6f8;
+  padding: 18px 32px;
+  margin:15px;
+}
+
+.test-body {
+  background: rgb(232,240,255);
+  padding: 24px 32px;
+  display: flex;
+  margin: 15px;
+  gap: 24px;               
+  align-items: center;
+}
+
+.form-builder-select:disabled {
+  background-color: #fff !important;
+  color: #212529;
+  opacity: 1;
+  cursor: default;
+  width:60%;
+}
